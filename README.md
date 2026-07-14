@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I am Mohd Sahil
 
-<!--
-**mohdsahil3533-sudo/mohdsahil3533-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am passionate about transforming raw data into meaningful business insights using Microsoft Excel.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Skills
+- Microsoft Excel
+- Data Cleaning
+- Pivot Tables
+- Pivot Charts
+- Dashboard Design
+- KPI Reporting
+- Business Analysis
+
+### 📂 Featured Project
+🔹 Excel Data Analytics Portfolio
+
+👉 https://github.com/mohdsahil3533-sudo/Excel-Data-Analytics-Portfolio
+
+### 🌱 Currently Learning
+- SQL
+- Power BI
+- Python
+
+### 📍 Location
+New Delhi, India
+
+### 📫 Contact
+✉️ mohdsahil3533@gmail.com
+
+⭐ Thank you for visiting my GitHub profile!
